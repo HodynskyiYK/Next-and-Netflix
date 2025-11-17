@@ -1,0 +1,14 @@
+// @use '../../../styles/globals.scss' as *;
+
+.logo {
+    color: var(--red);
+    font: 500 1.25rem/1 'Montserrat', sans-serif;
+
+    b {
+        font-weight: 900;
+    }
+
+    span {
+        inherits: font;
+    }
+}

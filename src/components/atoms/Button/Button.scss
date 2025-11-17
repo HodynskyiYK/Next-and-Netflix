@@ -1,0 +1,12 @@
+
+.btn {
+    color: var(--red);
+    background: rgba(#606060AD, 0.5);
+    border-radius: 4px;
+    padding: 0.5em 0.75em;
+    font: 600 1.25rem/1 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    text-align: right;
+    cursor: pointer;
+    transition: background 0.3s;
+}

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import "../styles/globals.scss";
+import { Header } from "@/components/organisms/Header/Header";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -20,9 +21,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${montserrat.className} antialiased`}
+        className={`${montserrat.className} antialiased min-h-screen`}
       >
-        {children}
+        <Header />
+        <main className="main flex-1 flex flex-col">
+          {children}
+        </main>
       </body>
     </html>
   );

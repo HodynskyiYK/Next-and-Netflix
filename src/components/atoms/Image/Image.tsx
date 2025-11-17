@@ -1,6 +1,6 @@
 import NextImage from "next/image";
 
-const Image = () => {
+export const Image = () => {
     return <NextImage
         className="image"
         src="/public/next.svg"
@@ -9,5 +9,3 @@ const Image = () => {
         height={37}
     />;
 };
-
-export default Image;
